@@ -1,0 +1,26 @@
+# API & Web
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+
+# ML / NLP
+scikit-learn
+pandas
+numpy
+joblib
+torch
+transformers
+datasets
+sentencepiece
+
+# Logging & Monitoring
+prometheus-client
+psutil
+
+# Optional: Visualization / EDA
+matplotlib
+seaborn
+
+# For Docker builds
+python-dotenv
